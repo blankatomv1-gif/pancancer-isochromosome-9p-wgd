@@ -1,0 +1,4604 @@
+{
+  "total_live_cellgemma_runs": 98,
+  "global_40run_replicate_stability": {
+    "n_drugs": 10,
+    "n_cells_per_drug": 4,
+    "mean_within_drug_jaccard": 0.2978,
+    "mean_between_drug_jaccard": 0.0932,
+    "mw_p": 3.932468520845232e-27,
+    "per_drug": {
+      "Sovilnesib": {
+        "mean_j": 0.395,
+        "up_4of4": [
+          "EEF1A1",
+          "HNRNPA1",
+          "HSP90AB1",
+          "LDHB",
+          "NAP1L1",
+          "NCL",
+          "NPM1",
+          "PCBP2",
+          "RPL13A",
+          "RPL18",
+          "RPL19",
+          "RPL23",
+          "RPL26",
+          "RPL31",
+          "RPL5",
+          "RPL7",
+          "RPS15A",
+          "RPS2",
+          "RPS27",
+          "RPS27A",
+          "RPS6",
+          "RPS7",
+          "TNIP1"
+        ],
+        "dn_4of4": [
+          "ATG7",
+          "BLZF1",
+          "BSG",
+          "CAPNS1",
+          "CD68",
+          "ERN1",
+          "GNB1",
+          "GOLPH3L",
+          "LAMA5",
+          "LENG8",
+          "MORF4L2",
+          "MT-ATP6",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-ND1",
+          "MT-ND4L",
+          "MT-ND5",
+          "NABP1",
+          "NCOA7",
+          "NF1",
+          "SLCO1B3-SLCO1B7",
+          "SOS2",
+          "TAPBP",
+          "USP34",
+          "ZBTB20"
+        ],
+        "up_ge3": [
+          [
+            "EEF1A1",
+            4
+          ],
+          [
+            "HNRNPA1",
+            4
+          ],
+          [
+            "HSP90AB1",
+            4
+          ],
+          [
+            "LDHB",
+            4
+          ],
+          [
+            "NAP1L1",
+            4
+          ],
+          [
+            "NCL",
+            4
+          ],
+          [
+            "NPM1",
+            4
+          ],
+          [
+            "PCBP2",
+            4
+          ],
+          [
+            "RPL13A",
+            4
+          ],
+          [
+            "RPL18",
+            4
+          ],
+          [
+            "RPL19",
+            4
+          ],
+          [
+            "RPL23",
+            4
+          ],
+          [
+            "RPL26",
+            4
+          ],
+          [
+            "RPL31",
+            4
+          ],
+          [
+            "RPL5",
+            4
+          ],
+          [
+            "RPL7",
+            4
+          ],
+          [
+            "RPS15A",
+            4
+          ],
+          [
+            "RPS2",
+            4
+          ],
+          [
+            "RPS27",
+            4
+          ],
+          [
+            "RPS27A",
+            4
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "ATG7",
+            4
+          ],
+          [
+            "BLZF1",
+            4
+          ],
+          [
+            "BSG",
+            4
+          ],
+          [
+            "CAPNS1",
+            4
+          ],
+          [
+            "CD68",
+            4
+          ],
+          [
+            "ERN1",
+            4
+          ],
+          [
+            "GNB1",
+            4
+          ],
+          [
+            "GOLPH3L",
+            4
+          ],
+          [
+            "LAMA5",
+            4
+          ],
+          [
+            "LENG8",
+            4
+          ],
+          [
+            "MORF4L2",
+            4
+          ],
+          [
+            "MT-ATP6",
+            4
+          ],
+          [
+            "MT-CO1",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "MT-CYB",
+            4
+          ],
+          [
+            "MT-ND1",
+            4
+          ],
+          [
+            "MT-ND4L",
+            4
+          ],
+          [
+            "MT-ND5",
+            4
+          ],
+          [
+            "NABP1",
+            4
+          ],
+          [
+            "NCOA7",
+            4
+          ]
+        ]
+      },
+      "Volasertib": {
+        "mean_j": 0.2886,
+        "up_4of4": [
+          "ATP1B3",
+          "NCL",
+          "NUP35",
+          "RPL6",
+          "TRIO"
+        ],
+        "dn_4of4": [
+          "ANXA4",
+          "BMPR2",
+          "FTH1",
+          "HELZ2",
+          "IGFBP3",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-ND1",
+          "NCOA2",
+          "PRKCA",
+          "RAP1GAP2",
+          "RCOR1",
+          "RGS17",
+          "SEMA4B",
+          "SLCO1B3-SLCO1B7",
+          "SOS2",
+          "USO1"
+        ],
+        "up_ge3": [
+          [
+            "ATP1B3",
+            4
+          ],
+          [
+            "NCL",
+            4
+          ],
+          [
+            "NUP35",
+            4
+          ],
+          [
+            "RPL6",
+            4
+          ],
+          [
+            "TRIO",
+            4
+          ],
+          [
+            "ABHD17B",
+            3
+          ],
+          [
+            "BCAP31",
+            3
+          ],
+          [
+            "C16ORF87",
+            3
+          ],
+          [
+            "DRAM1",
+            3
+          ],
+          [
+            "DTNA",
+            3
+          ],
+          [
+            "EIF4B",
+            3
+          ],
+          [
+            "EIF4G2",
+            3
+          ],
+          [
+            "EPB41L2",
+            3
+          ],
+          [
+            "ETS1",
+            3
+          ],
+          [
+            "GPR158",
+            3
+          ],
+          [
+            "GPRC5B",
+            3
+          ],
+          [
+            "HSP90AB1",
+            3
+          ],
+          [
+            "IDH3A",
+            3
+          ],
+          [
+            "LHFPL6",
+            3
+          ],
+          [
+            "NPM1",
+            3
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "ANXA4",
+            4
+          ],
+          [
+            "BMPR2",
+            4
+          ],
+          [
+            "FTH1",
+            4
+          ],
+          [
+            "HELZ2",
+            4
+          ],
+          [
+            "IGFBP3",
+            4
+          ],
+          [
+            "MT-CO1",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "MT-ND1",
+            4
+          ],
+          [
+            "NCOA2",
+            4
+          ],
+          [
+            "PRKCA",
+            4
+          ],
+          [
+            "RAP1GAP2",
+            4
+          ],
+          [
+            "RCOR1",
+            4
+          ],
+          [
+            "RGS17",
+            4
+          ],
+          [
+            "SEMA4B",
+            4
+          ],
+          [
+            "SLCO1B3-SLCO1B7",
+            4
+          ],
+          [
+            "SOS2",
+            4
+          ],
+          [
+            "USO1",
+            4
+          ],
+          [
+            "AADAC",
+            3
+          ],
+          [
+            "AHNAK2",
+            3
+          ],
+          [
+            "AMIGO2",
+            3
+          ]
+        ]
+      },
+      "MRTX1719": {
+        "mean_j": 0.4378,
+        "up_4of4": [
+          "ACTG1",
+          "HSP90AA1",
+          "HSP90AB1",
+          "HSPD1",
+          "MT-ND2",
+          "MT-ND4",
+          "MT2A",
+          "NPM1",
+          "PTMA",
+          "RPL11",
+          "RPL12",
+          "RPL13A",
+          "RPL18",
+          "RPL19",
+          "RPL23",
+          "RPL26",
+          "RPL27",
+          "RPL31",
+          "RPL32",
+          "RPL34",
+          "RPL37A",
+          "RPL5",
+          "RPL7",
+          "RPL8",
+          "RPLP0",
+          "RPLP1",
+          "RPLP2",
+          "RPS12",
+          "RPS14",
+          "RPS16",
+          "RPS17",
+          "RPS19",
+          "RPS27A",
+          "RPS6",
+          "RPS8",
+          "TPT1"
+        ],
+        "dn_4of4": [
+          "ATG7",
+          "CDH4",
+          "COPA",
+          "CREB3L2",
+          "DAPK1",
+          "GOLGA3",
+          "GOLPH3L",
+          "IBTK",
+          "IQGAP1",
+          "KCNMA1",
+          "LTBP4",
+          "NDEL1",
+          "PALLD",
+          "PDIA5",
+          "PRKCA",
+          "PTPRJ",
+          "SAMD4A",
+          "SLCO1B3-SLCO1B7",
+          "SOS2",
+          "STRN3",
+          "TFG",
+          "TMEM165",
+          "USP34",
+          "ZCCHC7"
+        ],
+        "up_ge3": [
+          [
+            "ACTG1",
+            4
+          ],
+          [
+            "HSP90AA1",
+            4
+          ],
+          [
+            "HSP90AB1",
+            4
+          ],
+          [
+            "HSPD1",
+            4
+          ],
+          [
+            "MT-ND2",
+            4
+          ],
+          [
+            "MT-ND4",
+            4
+          ],
+          [
+            "MT2A",
+            4
+          ],
+          [
+            "NPM1",
+            4
+          ],
+          [
+            "PTMA",
+            4
+          ],
+          [
+            "RPL11",
+            4
+          ],
+          [
+            "RPL12",
+            4
+          ],
+          [
+            "RPL13A",
+            4
+          ],
+          [
+            "RPL18",
+            4
+          ],
+          [
+            "RPL19",
+            4
+          ],
+          [
+            "RPL23",
+            4
+          ],
+          [
+            "RPL26",
+            4
+          ],
+          [
+            "RPL27",
+            4
+          ],
+          [
+            "RPL31",
+            4
+          ],
+          [
+            "RPL32",
+            4
+          ],
+          [
+            "RPL34",
+            4
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "ATG7",
+            4
+          ],
+          [
+            "CDH4",
+            4
+          ],
+          [
+            "COPA",
+            4
+          ],
+          [
+            "CREB3L2",
+            4
+          ],
+          [
+            "DAPK1",
+            4
+          ],
+          [
+            "GOLGA3",
+            4
+          ],
+          [
+            "GOLPH3L",
+            4
+          ],
+          [
+            "IBTK",
+            4
+          ],
+          [
+            "IQGAP1",
+            4
+          ],
+          [
+            "KCNMA1",
+            4
+          ],
+          [
+            "LTBP4",
+            4
+          ],
+          [
+            "NDEL1",
+            4
+          ],
+          [
+            "PALLD",
+            4
+          ],
+          [
+            "PDIA5",
+            4
+          ],
+          [
+            "PRKCA",
+            4
+          ],
+          [
+            "PTPRJ",
+            4
+          ],
+          [
+            "SAMD4A",
+            4
+          ],
+          [
+            "SLCO1B3-SLCO1B7",
+            4
+          ],
+          [
+            "SOS2",
+            4
+          ],
+          [
+            "STRN3",
+            4
+          ]
+        ]
+      },
+      "Paclitaxel": {
+        "mean_j": 0.1686,
+        "up_4of4": [
+          "HMGN2",
+          "NPM1",
+          "SLC25A37",
+          "TFPI2"
+        ],
+        "dn_4of4": [
+          "CMIP",
+          "IGFBP3",
+          "PDGFA",
+          "PLCXD1",
+          "RIPK2"
+        ],
+        "up_ge3": [
+          [
+            "HMGN2",
+            4
+          ],
+          [
+            "NPM1",
+            4
+          ],
+          [
+            "SLC25A37",
+            4
+          ],
+          [
+            "TFPI2",
+            4
+          ],
+          [
+            "AAGAB",
+            3
+          ],
+          [
+            "ANLN",
+            3
+          ],
+          [
+            "CSE1L",
+            3
+          ],
+          [
+            "EIF1",
+            3
+          ],
+          [
+            "GTF2I",
+            3
+          ],
+          [
+            "HSPA9",
+            3
+          ],
+          [
+            "KTN1",
+            3
+          ],
+          [
+            "MELK",
+            3
+          ],
+          [
+            "MTPN",
+            3
+          ],
+          [
+            "NAP1L1",
+            3
+          ],
+          [
+            "NCL",
+            3
+          ],
+          [
+            "PUM2",
+            3
+          ],
+          [
+            "RPS17",
+            3
+          ],
+          [
+            "SBNO1",
+            3
+          ],
+          [
+            "SET",
+            3
+          ],
+          [
+            "SMC6",
+            3
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "CMIP",
+            4
+          ],
+          [
+            "IGFBP3",
+            4
+          ],
+          [
+            "PDGFA",
+            4
+          ],
+          [
+            "PLCXD1",
+            4
+          ],
+          [
+            "RIPK2",
+            4
+          ],
+          [
+            "AHNAK2",
+            3
+          ],
+          [
+            "ATP10A",
+            3
+          ],
+          [
+            "AUTS2",
+            3
+          ],
+          [
+            "BSG",
+            3
+          ],
+          [
+            "CA12",
+            3
+          ],
+          [
+            "DLGAP4",
+            3
+          ],
+          [
+            "ERLEC1",
+            3
+          ],
+          [
+            "IGFBP4",
+            3
+          ],
+          [
+            "LAMA5",
+            3
+          ],
+          [
+            "MT-CO1",
+            3
+          ],
+          [
+            "MT-CO3",
+            3
+          ],
+          [
+            "MT-ND4",
+            3
+          ],
+          [
+            "MYO1E",
+            3
+          ],
+          [
+            "PDLIM5",
+            3
+          ],
+          [
+            "PLSCR1",
+            3
+          ]
+        ]
+      },
+      "MMAE": {
+        "mean_j": 0.3729,
+        "up_4of4": [
+          "ANP32B",
+          "EEF1A1",
+          "H1-4",
+          "HNRNPA1",
+          "HNRNPA2B1",
+          "HSP90AB1",
+          "MCL1",
+          "MSN",
+          "MYH9",
+          "NCL",
+          "NPM1",
+          "PNN",
+          "PPP1R15A",
+          "RPL11",
+          "RPL18",
+          "RPL26",
+          "RPL4",
+          "RPL7",
+          "RPS12",
+          "RPS17",
+          "RPS7",
+          "SET",
+          "TNIP1"
+        ],
+        "dn_4of4": [
+          "ANKIB1",
+          "ANXA4",
+          "ARF4",
+          "ATG7",
+          "CD99",
+          "DAPK1",
+          "EHD2",
+          "ERLEC1",
+          "FTH1",
+          "IBTK",
+          "IGFBP4",
+          "LAMA5",
+          "LPGAT1",
+          "MAP3K13",
+          "MT-ATP6",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-ND1",
+          "NDRG1",
+          "NFAT5",
+          "P4HB",
+          "RGS17",
+          "SEMA4B",
+          "SLCO1B3-SLCO1B7"
+        ],
+        "up_ge3": [
+          [
+            "ANP32B",
+            4
+          ],
+          [
+            "EEF1A1",
+            4
+          ],
+          [
+            "H1-4",
+            4
+          ],
+          [
+            "HNRNPA1",
+            4
+          ],
+          [
+            "HNRNPA2B1",
+            4
+          ],
+          [
+            "HSP90AB1",
+            4
+          ],
+          [
+            "MCL1",
+            4
+          ],
+          [
+            "MSN",
+            4
+          ],
+          [
+            "MYH9",
+            4
+          ],
+          [
+            "NCL",
+            4
+          ],
+          [
+            "NPM1",
+            4
+          ],
+          [
+            "PNN",
+            4
+          ],
+          [
+            "PPP1R15A",
+            4
+          ],
+          [
+            "RPL11",
+            4
+          ],
+          [
+            "RPL18",
+            4
+          ],
+          [
+            "RPL26",
+            4
+          ],
+          [
+            "RPL4",
+            4
+          ],
+          [
+            "RPL7",
+            4
+          ],
+          [
+            "RPS12",
+            4
+          ],
+          [
+            "RPS17",
+            4
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "ANKIB1",
+            4
+          ],
+          [
+            "ANXA4",
+            4
+          ],
+          [
+            "ARF4",
+            4
+          ],
+          [
+            "ATG7",
+            4
+          ],
+          [
+            "CD99",
+            4
+          ],
+          [
+            "DAPK1",
+            4
+          ],
+          [
+            "EHD2",
+            4
+          ],
+          [
+            "ERLEC1",
+            4
+          ],
+          [
+            "FTH1",
+            4
+          ],
+          [
+            "IBTK",
+            4
+          ],
+          [
+            "IGFBP4",
+            4
+          ],
+          [
+            "LAMA5",
+            4
+          ],
+          [
+            "LPGAT1",
+            4
+          ],
+          [
+            "MAP3K13",
+            4
+          ],
+          [
+            "MT-ATP6",
+            4
+          ],
+          [
+            "MT-CO1",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "MT-ND1",
+            4
+          ],
+          [
+            "NDRG1",
+            4
+          ],
+          [
+            "NFAT5",
+            4
+          ]
+        ]
+      },
+      "Exatecan": {
+        "mean_j": 0.2113,
+        "up_4of4": [
+          "BIRC2",
+          "NCL",
+          "RTN4"
+        ],
+        "dn_4of4": [
+          "ACLY",
+          "C3",
+          "C6ORF62",
+          "ERN1",
+          "FTH1",
+          "IGFBP3",
+          "IGFBP4",
+          "MT-CO3",
+          "OSMR",
+          "OTUD5",
+          "PLCXD1",
+          "SEMA4B"
+        ],
+        "up_ge3": [
+          [
+            "BIRC2",
+            4
+          ],
+          [
+            "NCL",
+            4
+          ],
+          [
+            "RTN4",
+            4
+          ],
+          [
+            "AAGAB",
+            3
+          ],
+          [
+            "ABCF1",
+            3
+          ],
+          [
+            "CCDC47",
+            3
+          ],
+          [
+            "CSE1L",
+            3
+          ],
+          [
+            "HSPA9",
+            3
+          ],
+          [
+            "KTN1",
+            3
+          ],
+          [
+            "MATR3",
+            3
+          ],
+          [
+            "MYH9",
+            3
+          ],
+          [
+            "NPM1",
+            3
+          ],
+          [
+            "OLA1",
+            3
+          ],
+          [
+            "PNN",
+            3
+          ],
+          [
+            "PPP1R15A",
+            3
+          ],
+          [
+            "PTMA",
+            3
+          ],
+          [
+            "PUM2",
+            3
+          ],
+          [
+            "RPL23",
+            3
+          ],
+          [
+            "RPL26",
+            3
+          ],
+          [
+            "RPS17",
+            3
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "ACLY",
+            4
+          ],
+          [
+            "C3",
+            4
+          ],
+          [
+            "C6ORF62",
+            4
+          ],
+          [
+            "ERN1",
+            4
+          ],
+          [
+            "FTH1",
+            4
+          ],
+          [
+            "IGFBP3",
+            4
+          ],
+          [
+            "IGFBP4",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "OSMR",
+            4
+          ],
+          [
+            "OTUD5",
+            4
+          ],
+          [
+            "PLCXD1",
+            4
+          ],
+          [
+            "SEMA4B",
+            4
+          ],
+          [
+            "ALDOA",
+            3
+          ],
+          [
+            "ANXA4",
+            3
+          ],
+          [
+            "BSG",
+            3
+          ],
+          [
+            "CAPNS1",
+            3
+          ],
+          [
+            "CD68",
+            3
+          ],
+          [
+            "CNP",
+            3
+          ],
+          [
+            "CSRP1",
+            3
+          ],
+          [
+            "CYP2S1",
+            3
+          ]
+        ]
+      },
+      "SN-38": {
+        "mean_j": 0.3794,
+        "up_4of4": [
+          "FTL",
+          "HSP90AB1",
+          "NCL",
+          "NPM1",
+          "PABPC1",
+          "PPP1R15A",
+          "RPL18",
+          "RPL19",
+          "RPL23",
+          "RPL26",
+          "RPL31",
+          "RPL35",
+          "RPL37A",
+          "RPL5",
+          "RPL7",
+          "RPL7A",
+          "RPLP1",
+          "RPLP2",
+          "RPS12",
+          "RPS16",
+          "RPS17",
+          "RPS19",
+          "RPS27",
+          "RPS27A",
+          "RPS29",
+          "RPS5",
+          "RPS6",
+          "RPS8",
+          "RSL1D1",
+          "TKT"
+        ],
+        "dn_4of4": [
+          "BMPR2",
+          "CD55",
+          "DUSP16",
+          "EGR1",
+          "ERN1",
+          "EXT1",
+          "FTH1",
+          "IGF1R",
+          "IGFBP4",
+          "LENG8",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-ND1",
+          "OSMR",
+          "SEMA4B",
+          "TAPBP",
+          "TRIB1",
+          "VCL",
+          "ZBTB20"
+        ],
+        "up_ge3": [
+          [
+            "FTL",
+            4
+          ],
+          [
+            "HSP90AB1",
+            4
+          ],
+          [
+            "NCL",
+            4
+          ],
+          [
+            "NPM1",
+            4
+          ],
+          [
+            "PABPC1",
+            4
+          ],
+          [
+            "PPP1R15A",
+            4
+          ],
+          [
+            "RPL18",
+            4
+          ],
+          [
+            "RPL19",
+            4
+          ],
+          [
+            "RPL23",
+            4
+          ],
+          [
+            "RPL26",
+            4
+          ],
+          [
+            "RPL31",
+            4
+          ],
+          [
+            "RPL35",
+            4
+          ],
+          [
+            "RPL37A",
+            4
+          ],
+          [
+            "RPL5",
+            4
+          ],
+          [
+            "RPL7",
+            4
+          ],
+          [
+            "RPL7A",
+            4
+          ],
+          [
+            "RPLP1",
+            4
+          ],
+          [
+            "RPLP2",
+            4
+          ],
+          [
+            "RPS12",
+            4
+          ],
+          [
+            "RPS16",
+            4
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "BMPR2",
+            4
+          ],
+          [
+            "CD55",
+            4
+          ],
+          [
+            "DUSP16",
+            4
+          ],
+          [
+            "EGR1",
+            4
+          ],
+          [
+            "ERN1",
+            4
+          ],
+          [
+            "EXT1",
+            4
+          ],
+          [
+            "FTH1",
+            4
+          ],
+          [
+            "IGF1R",
+            4
+          ],
+          [
+            "IGFBP4",
+            4
+          ],
+          [
+            "LENG8",
+            4
+          ],
+          [
+            "MT-CO1",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "MT-CYB",
+            4
+          ],
+          [
+            "MT-ND1",
+            4
+          ],
+          [
+            "OSMR",
+            4
+          ],
+          [
+            "SEMA4B",
+            4
+          ],
+          [
+            "TAPBP",
+            4
+          ],
+          [
+            "TRIB1",
+            4
+          ],
+          [
+            "VCL",
+            4
+          ],
+          [
+            "ZBTB20",
+            4
+          ]
+        ]
+      },
+      "RSL3": {
+        "mean_j": 0.3458,
+        "up_4of4": [
+          "BCL2L1",
+          "CHD3",
+          "CTTN",
+          "EIF3A",
+          "FDXR",
+          "H2AJ",
+          "MT-ATP8",
+          "MT-ND6",
+          "MYL6",
+          "NCL",
+          "RPS15A",
+          "TAF15",
+          "THRAP3"
+        ],
+        "dn_4of4": [
+          "ALDOA",
+          "ARF1",
+          "ARIH1",
+          "ARL5B",
+          "BSG",
+          "DNAJC3",
+          "ERLEC1",
+          "ERO1A",
+          "FOSB",
+          "FTH1",
+          "FTL",
+          "GAPDH",
+          "MAP1LC3B",
+          "MT-CO3",
+          "MT-ND1",
+          "P4HB",
+          "PNPLA8",
+          "PPP1R15B",
+          "PRRC1",
+          "RIPK2",
+          "SCD",
+          "STC1",
+          "TAPBP",
+          "TMEM123",
+          "ZFP36"
+        ],
+        "up_ge3": [
+          [
+            "BCL2L1",
+            4
+          ],
+          [
+            "CHD3",
+            4
+          ],
+          [
+            "CTTN",
+            4
+          ],
+          [
+            "EIF3A",
+            4
+          ],
+          [
+            "FDXR",
+            4
+          ],
+          [
+            "H2AJ",
+            4
+          ],
+          [
+            "MT-ATP8",
+            4
+          ],
+          [
+            "MT-ND6",
+            4
+          ],
+          [
+            "MYL6",
+            4
+          ],
+          [
+            "NCL",
+            4
+          ],
+          [
+            "RPS15A",
+            4
+          ],
+          [
+            "TAF15",
+            4
+          ],
+          [
+            "THRAP3",
+            4
+          ],
+          [
+            "AKAP12",
+            3
+          ],
+          [
+            "ANKRD36B",
+            3
+          ],
+          [
+            "ANXA8L1",
+            3
+          ],
+          [
+            "ARHGEF1",
+            3
+          ],
+          [
+            "CDK5RAP3",
+            3
+          ],
+          [
+            "CENPB",
+            3
+          ],
+          [
+            "COL7A1",
+            3
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "ALDOA",
+            4
+          ],
+          [
+            "ARF1",
+            4
+          ],
+          [
+            "ARIH1",
+            4
+          ],
+          [
+            "ARL5B",
+            4
+          ],
+          [
+            "BSG",
+            4
+          ],
+          [
+            "DNAJC3",
+            4
+          ],
+          [
+            "ERLEC1",
+            4
+          ],
+          [
+            "ERO1A",
+            4
+          ],
+          [
+            "FOSB",
+            4
+          ],
+          [
+            "FTH1",
+            4
+          ],
+          [
+            "FTL",
+            4
+          ],
+          [
+            "GAPDH",
+            4
+          ],
+          [
+            "MAP1LC3B",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "MT-ND1",
+            4
+          ],
+          [
+            "P4HB",
+            4
+          ],
+          [
+            "PNPLA8",
+            4
+          ],
+          [
+            "PPP1R15B",
+            4
+          ],
+          [
+            "PRRC1",
+            4
+          ],
+          [
+            "RIPK2",
+            4
+          ]
+        ]
+      },
+      "Ruxolitinib": {
+        "mean_j": 0.2223,
+        "up_4of4": [
+          "AHNAK2",
+          "BCAP31",
+          "EHBP1L1",
+          "GPI",
+          "MSN",
+          "MT-ND6",
+          "PFKFB3",
+          "PPP2R2C",
+          "RALB",
+          "SPTAN1"
+        ],
+        "dn_4of4": [
+          "FOSB",
+          "IGFBP4",
+          "MORF4L2",
+          "MT-ATP6",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-ND1",
+          "MT-ND4",
+          "MT-ND5",
+          "PLEKHB2"
+        ],
+        "up_ge3": [
+          [
+            "AHNAK2",
+            4
+          ],
+          [
+            "BCAP31",
+            4
+          ],
+          [
+            "EHBP1L1",
+            4
+          ],
+          [
+            "GPI",
+            4
+          ],
+          [
+            "MSN",
+            4
+          ],
+          [
+            "MT-ND6",
+            4
+          ],
+          [
+            "PFKFB3",
+            4
+          ],
+          [
+            "PPP2R2C",
+            4
+          ],
+          [
+            "RALB",
+            4
+          ],
+          [
+            "SPTAN1",
+            4
+          ],
+          [
+            "AHNAK",
+            3
+          ],
+          [
+            "ANXA2",
+            3
+          ],
+          [
+            "APLP2",
+            3
+          ],
+          [
+            "BACE2",
+            3
+          ],
+          [
+            "CALU",
+            3
+          ],
+          [
+            "CEP250",
+            3
+          ],
+          [
+            "CHMP4B",
+            3
+          ],
+          [
+            "DCTN1",
+            3
+          ],
+          [
+            "EEF1A1",
+            3
+          ],
+          [
+            "EIF4A2",
+            3
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "FOSB",
+            4
+          ],
+          [
+            "IGFBP4",
+            4
+          ],
+          [
+            "MORF4L2",
+            4
+          ],
+          [
+            "MT-ATP6",
+            4
+          ],
+          [
+            "MT-CO1",
+            4
+          ],
+          [
+            "MT-CO3",
+            4
+          ],
+          [
+            "MT-CYB",
+            4
+          ],
+          [
+            "MT-ND1",
+            4
+          ],
+          [
+            "MT-ND4",
+            4
+          ],
+          [
+            "MT-ND5",
+            4
+          ],
+          [
+            "PLEKHB2",
+            4
+          ],
+          [
+            "ARL5B",
+            3
+          ],
+          [
+            "CAPNS1",
+            3
+          ],
+          [
+            "FTL",
+            3
+          ],
+          [
+            "LUC7L",
+            3
+          ],
+          [
+            "MAP1LC3B",
+            3
+          ],
+          [
+            "MT-ND2",
+            3
+          ],
+          [
+            "NFKBIZ",
+            3
+          ],
+          [
+            "NINJ1",
+            3
+          ],
+          [
+            "PTBP3",
+            3
+          ]
+        ]
+      },
+      "Decitabine": {
+        "mean_j": 0.1564,
+        "up_4of4": [
+          "GPI",
+          "NEK6"
+        ],
+        "dn_4of4": [
+          "KLF6",
+          "MT-ATP6",
+          "MT-CO1",
+          "MT-ND4"
+        ],
+        "up_ge3": [
+          [
+            "GPI",
+            4
+          ],
+          [
+            "NEK6",
+            4
+          ],
+          [
+            "AHNAK2",
+            3
+          ],
+          [
+            "BCL2L1",
+            3
+          ],
+          [
+            "COL7A1",
+            3
+          ],
+          [
+            "EHBP1L1",
+            3
+          ],
+          [
+            "ENGASE",
+            3
+          ],
+          [
+            "FTH1",
+            3
+          ],
+          [
+            "ITPR3",
+            3
+          ],
+          [
+            "KRI1",
+            3
+          ],
+          [
+            "LTBP4",
+            3
+          ],
+          [
+            "PFKFB3",
+            3
+          ],
+          [
+            "PLEC",
+            3
+          ],
+          [
+            "TEX261",
+            3
+          ]
+        ],
+        "dn_ge3": [
+          [
+            "KLF6",
+            4
+          ],
+          [
+            "MT-ATP6",
+            4
+          ],
+          [
+            "MT-CO1",
+            4
+          ],
+          [
+            "MT-ND4",
+            4
+          ],
+          [
+            "BTG1",
+            3
+          ],
+          [
+            "CRIP1",
+            3
+          ],
+          [
+            "FOSB",
+            3
+          ],
+          [
+            "FTL",
+            3
+          ],
+          [
+            "GAPDH",
+            3
+          ],
+          [
+            "MT-CO3",
+            3
+          ],
+          [
+            "PABPC1",
+            3
+          ],
+          [
+            "PSME2",
+            3
+          ],
+          [
+            "RPL36",
+            3
+          ],
+          [
+            "RPL37",
+            3
+          ],
+          [
+            "RPL37A",
+            3
+          ],
+          [
+            "RPL5",
+            3
+          ],
+          [
+            "RPL7",
+            3
+          ],
+          [
+            "RPL9",
+            3
+          ],
+          [
+            "RPLP1",
+            3
+          ],
+          [
+            "RPS12",
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "cross_10drug_4cell_matrix": {
+    "Sovilnesib": {
+      "FTH1_up": 0,
+      "FTH1_dn": 3,
+      "SCD_dn": 0,
+      "MCL1_up": 0,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 0,
+      "PFKFB3_up": 3,
+      "MT_OXPHOS_dn": 4
+    },
+    "Volasertib": {
+      "FTH1_up": 0,
+      "FTH1_dn": 4,
+      "SCD_dn": 0,
+      "MCL1_up": 0,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 2,
+      "PFKFB3_up": 2,
+      "MT_OXPHOS_dn": 4
+    },
+    "MRTX1719": {
+      "FTH1_up": 0,
+      "FTH1_dn": 0,
+      "SCD_dn": 0,
+      "MCL1_up": 0,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 0,
+      "PFKFB3_up": 1,
+      "MT_OXPHOS_dn": 3
+    },
+    "Paclitaxel": {
+      "FTH1_up": 0,
+      "FTH1_dn": 1,
+      "SCD_dn": 2,
+      "MCL1_up": 0,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 3,
+      "PFKFB3_up": 0,
+      "MT_OXPHOS_dn": 3
+    },
+    "MMAE": {
+      "FTH1_up": 0,
+      "FTH1_dn": 4,
+      "SCD_dn": 0,
+      "MCL1_up": 4,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 0,
+      "PFKFB3_up": 2,
+      "MT_OXPHOS_dn": 4
+    },
+    "Exatecan": {
+      "FTH1_up": 0,
+      "FTH1_dn": 4,
+      "SCD_dn": 1,
+      "MCL1_up": 0,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 4,
+      "PFKFB3_up": 2,
+      "MT_OXPHOS_dn": 4
+    },
+    "SN-38": {
+      "FTH1_up": 0,
+      "FTH1_dn": 4,
+      "SCD_dn": 0,
+      "MCL1_up": 0,
+      "BCL2L1_up": 0,
+      "B2M_dn": 0,
+      "ISG_dn": 3,
+      "PFKFB3_up": 2,
+      "MT_OXPHOS_dn": 4
+    },
+    "RSL3": {
+      "FTH1_up": 0,
+      "FTH1_dn": 4,
+      "SCD_dn": 4,
+      "MCL1_up": 0,
+      "BCL2L1_up": 4,
+      "B2M_dn": 0,
+      "ISG_dn": 0,
+      "PFKFB3_up": 1,
+      "MT_OXPHOS_dn": 4
+    },
+    "Ruxolitinib": {
+      "FTH1_up": 1,
+      "FTH1_dn": 2,
+      "SCD_dn": 1,
+      "MCL1_up": 3,
+      "BCL2L1_up": 0,
+      "B2M_dn": 1,
+      "ISG_dn": 0,
+      "PFKFB3_up": 4,
+      "MT_OXPHOS_dn": 4
+    },
+    "Decitabine": {
+      "FTH1_up": 3,
+      "FTH1_dn": 1,
+      "SCD_dn": 0,
+      "MCL1_up": 2,
+      "BCL2L1_up": 3,
+      "B2M_dn": 0,
+      "ISG_dn": 0,
+      "PFKFB3_up": 3,
+      "MT_OXPHOS_dn": 4
+    }
+  },
+  "decitabine_vs_other_fth1_fisher_p": 0.0015866068497647449,
+  "m1_replicate_hits": {
+    "Sovilnesib": {
+      "PPP1R15A": {
+        "up": 3,
+        "dn": 0
+      },
+      "FTH1": {
+        "up": 0,
+        "dn": 3
+      },
+      "MT-CO3": {
+        "up": 0,
+        "dn": 4
+      },
+      "MT-CO1": {
+        "up": 0,
+        "dn": 4
+      },
+      "MT2A": {
+        "up": 2,
+        "dn": 0
+      },
+      "PFKFB3": {
+        "up": 3,
+        "dn": 0
+      },
+      "ATG7": {
+        "up": 0,
+        "dn": 4
+      }
+    },
+    "Volasertib": {
+      "PPP1R15A": {
+        "up": 3,
+        "dn": 0
+      },
+      "FTH1": {
+        "up": 0,
+        "dn": 4
+      },
+      "NDRG1": {
+        "up": 0,
+        "dn": 3
+      },
+      "MT-CO3": {
+        "up": 0,
+        "dn": 4
+      },
+      "MT-CO1": {
+        "up": 0,
+        "dn": 4
+      },
+      "PFKFB3": {
+        "up": 2,
+        "dn": 0
+      },
+      "RNF213": {
+        "up": 0,
+        "dn": 2
+      },
+      "LRP1": {
+        "up": 0,
+        "dn": 2
+      },
+      "LOXL2": {
+        "up": 0,
+        "dn": 2
+      },
+      "IGFBP3": {
+        "up": 0,
+        "dn": 4
+      },
+      "ATG7": {
+        "up": 0,
+        "dn": 3
+      }
+    },
+    "MRTX1719": {
+      "FTL": {
+        "up": 3,
+        "dn": 0
+      },
+      "MT-CO3": {
+        "up": 0,
+        "dn": 3
+      },
+      "MT2A": {
+        "up": 4,
+        "dn": 0
+      },
+      "ATG7": {
+        "up": 0,
+        "dn": 4
+      }
+    }
+  },
+  "m1_tcga_virtual_trials": {
+    "m1_vct_tp53trunc_highfga_sovilnesib": {
+      "archetype": "TCGA_TP53Trunc_HighFGA",
+      "drug": "Sovilnesib",
+      "top_up_15": [
+        "MT2A",
+        "SET",
+        "RPL7",
+        "PFKFB3",
+        "NPM1",
+        "RPS29",
+        "MYH9",
+        "RPS27A",
+        "RPL23",
+        "GPI",
+        "PLOD2",
+        "RPS17",
+        "RPL19",
+        "NAP1L1",
+        "RPL18"
+      ],
+      "top_dn_15": [
+        "MT-ND1",
+        "MT-CO3",
+        "MT-ND5",
+        "ZBTB20",
+        "NCOA7",
+        "MT-CO1",
+        "MT-ATP6",
+        "MORF4L2",
+        "MT-CYB",
+        "FTH1",
+        "CREBBP",
+        "TMEM263",
+        "TAPBP",
+        "LENG8",
+        "NABP1"
+      ],
+      "key_hits": {
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 19,
+          "lfc": 0.2527,
+          "res_lfc": 0.1085
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -10,
+          "lfc": -0.1814,
+          "res_lfc": -0.1914
+        },
+        "MT-CO3": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.3904,
+          "res_lfc": -0.1879
+        },
+        "MT-CO1": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.3248,
+          "res_lfc": -0.203
+        },
+        "MT2A": {
+          "s1": 1,
+          "rank": 1,
+          "lfc": 0.2487,
+          "res_lfc": 0.1909
+        },
+        "PFKFB3": {
+          "s1": 1,
+          "rank": 4,
+          "lfc": 0.1888,
+          "res_lfc": 0.1659
+        },
+        "ATG7": {
+          "s1": -1,
+          "rank": -27,
+          "lfc": null,
+          "res_lfc": null
+        }
+      }
+    },
+    "m1_vct_tp53wt_diploid_sovilnesib": {
+      "archetype": "TCGA_TP53WT_Diploid",
+      "drug": "Sovilnesib",
+      "top_up_15": [
+        "MT2A",
+        "SET",
+        "RPL7",
+        "PFKFB3",
+        "RPL26",
+        "RPS29",
+        "PPP1R15A",
+        "RPS27A",
+        "PCBP2",
+        "GPI",
+        "NPM1",
+        "RPS17",
+        "RPL19",
+        "RPL23",
+        "RPL18"
+      ],
+      "top_dn_15": [
+        "MT-ND1",
+        "MT-CO3",
+        "MT-ND5",
+        "ZBTB20",
+        "NCOA7",
+        "MT-CO1",
+        "MT-ATP6",
+        "ERN1",
+        "TMEM165",
+        "FTH1",
+        "CREBBP",
+        "VCL",
+        "CD68",
+        "TAPBP",
+        "NABP1"
+      ],
+      "key_hits": {
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 7,
+          "lfc": 0.3026,
+          "res_lfc": 0.1583
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -10,
+          "lfc": -0.1771,
+          "res_lfc": -0.1871
+        },
+        "MT-CO3": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.3904,
+          "res_lfc": -0.1879
+        },
+        "MT-CO1": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.3248,
+          "res_lfc": -0.203
+        },
+        "MT2A": {
+          "s1": 1,
+          "rank": 1,
+          "lfc": 0.2487,
+          "res_lfc": 0.1909
+        },
+        "PFKFB3": {
+          "s1": 1,
+          "rank": 4,
+          "lfc": 0.1888,
+          "res_lfc": 0.1659
+        },
+        "ATG7": {
+          "s1": -1,
+          "rank": -20,
+          "lfc": -0.136,
+          "res_lfc": -0.1025
+        }
+      }
+    },
+    "m1_vct_9ploss_mtapdel_mrtx1719": {
+      "archetype": "TCGA_9pLoss_MTAPDel_HighTMB",
+      "drug": "MRTX1719",
+      "top_up_15": [
+        "NPM1",
+        "ACTG1",
+        "RPS17",
+        "RPS27A",
+        "HSP90AA1",
+        "RPS6",
+        "RPL26",
+        "RPL18",
+        "RPL23",
+        "SET",
+        "RPLP1",
+        "HSPD1",
+        "RPL19",
+        "NAP1L1",
+        "RPL31"
+      ],
+      "top_dn_15": [
+        "PTPRJ",
+        "SOD2",
+        "USP34",
+        "SEC31A",
+        "ZCCHC7",
+        "TMEM165",
+        "DAPK1",
+        "PALLD",
+        "GOSR1",
+        "IBTK",
+        "KCNMA1",
+        "MT-CO3",
+        "PRKCA",
+        "SOS2",
+        "ZBTB20"
+      ],
+      "key_hits": {
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 82,
+          "lfc": 0.1407,
+          "res_lfc": -0.0035
+        },
+        "FTL": {
+          "s1": 1,
+          "rank": 44,
+          "lfc": 0.0842,
+          "res_lfc": 0.0556
+        },
+        "MT-CO3": {
+          "s1": -1,
+          "rank": -12,
+          "lfc": -0.3441,
+          "res_lfc": -0.1416
+        },
+        "ATG7": {
+          "s1": -1,
+          "rank": -18,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "SOD2": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2095,
+          "res_lfc": -0.2237
+        }
+      }
+    },
+    "m1_vct_9pintact_hightmb_mrtx1719": {
+      "archetype": "TCGA_9pIntact_HighTMB",
+      "drug": "MRTX1719",
+      "top_up_15": [
+        "MT2A",
+        "MT-ATP6",
+        "MT-ND2",
+        "MT-ND4",
+        "RPS6",
+        "RPLP1",
+        "RPS17",
+        "RPL18",
+        "CALM1",
+        "ACTG1",
+        "HSP90AB1",
+        "HSPD1",
+        "PABPC1",
+        "RPL23",
+        "RPL31"
+      ],
+      "top_dn_15": [
+        "PTPRJ",
+        "SOD2",
+        "USP34",
+        "IBTK",
+        "ZCCHC7",
+        "SOS2",
+        "SLCO1B3-SLCO1B7",
+        "TMEM165",
+        "DENND4A",
+        "STRN3",
+        "KCNMA1",
+        "SEC31A",
+        "NDEL1",
+        "DAPK1",
+        "AKT3"
+      ],
+      "key_hits": {
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 26,
+          "lfc": 0.2286,
+          "res_lfc": 0.0844
+        },
+        "MT-CO3": {
+          "s1": -1,
+          "rank": -79,
+          "lfc": -0.205,
+          "res_lfc": -0.0025
+        },
+        "MT2A": {
+          "s1": 1,
+          "rank": 1,
+          "lfc": 0.2468,
+          "res_lfc": 0.189
+        },
+        "ATG7": {
+          "s1": -1,
+          "rank": -16,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "SOD2": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2169,
+          "res_lfc": -0.2311
+        }
+      }
+    },
+    "m1_vct_8ploss_8qgain_sovilnesib": {
+      "archetype": "TCGA_8pLoss_8qGain_Isochr",
+      "drug": "Sovilnesib",
+      "top_up_15": [
+        "MT2A",
+        "SET",
+        "RPL7",
+        "PFKFB3",
+        "NPM1",
+        "KTN1",
+        "PPP1R15A",
+        "RPS27",
+        "RPS27A",
+        "RAN",
+        "RPL26",
+        "CA8",
+        "RPL19",
+        "RPL23",
+        "RPL31"
+      ],
+      "top_dn_15": [
+        "MT-ND1",
+        "MT-ND5",
+        "MT-CO3",
+        "NABP1",
+        "TMEM165",
+        "MT-CO1",
+        "MT-ATP6",
+        "ERN1",
+        "PDLIM5",
+        "ATG7",
+        "ZFP36L1",
+        "VCL",
+        "MORF4L2",
+        "LENG8",
+        "ZBTB20"
+      ],
+      "key_hits": {
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 7,
+          "lfc": 0.3021,
+          "res_lfc": 0.1578
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -24,
+          "lfc": -0.1142,
+          "res_lfc": -0.1243
+        },
+        "MT-CO3": {
+          "s1": -1,
+          "rank": -3,
+          "lfc": -0.3855,
+          "res_lfc": -0.183
+        },
+        "MT-CO1": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.323,
+          "res_lfc": -0.2011
+        },
+        "MT2A": {
+          "s1": 1,
+          "rank": 1,
+          "lfc": 0.2482,
+          "res_lfc": 0.1904
+        },
+        "PFKFB3": {
+          "s1": 1,
+          "rank": 4,
+          "lfc": 0.1883,
+          "res_lfc": 0.1653
+        },
+        "ATG7": {
+          "s1": -1,
+          "rank": -10,
+          "lfc": -0.1677,
+          "res_lfc": -0.1342
+        }
+      }
+    },
+    "contrast_tp53trunc_vs_wt_sovilnesib": {
+      "jaccard": {
+        "j": 0.7067,
+        "same": 159,
+        "opp": 1,
+        "concordance": 0.9875
+      },
+      "a_unique_up": [
+        "YBX3",
+        "MYL6",
+        "SOD1",
+        "DGKD",
+        "NFE2L1",
+        "MT-ND6",
+        "METAP2",
+        "FAT1",
+        "EIF3A",
+        "SPTBN1",
+        "NONO",
+        "RPS9"
+      ],
+      "a_unique_dn": [
+        "NPC1",
+        "GCC2",
+        "CEP95",
+        "CDK2AP2",
+        "FAM53C",
+        "PHEX",
+        "MARVELD2",
+        "GM2A",
+        "EHD2",
+        "CAV1",
+        "FGFRL1",
+        "ZSCAN5A",
+        "APLF",
+        "SERTAD1",
+        "CSRP1"
+      ],
+      "b_unique_up": [
+        "RPS14",
+        "CIB1",
+        "NME2",
+        "SMYD3",
+        "PSMA7",
+        "DCTN1",
+        "PDCD5",
+        "RACK1",
+        "RPS16",
+        "MTR",
+        "RPS23",
+        "NDUFB9"
+      ],
+      "b_unique_dn": [
+        "TFPI",
+        "PTPRM",
+        "MROH1",
+        "OSMR",
+        "MT-ATP8",
+        "PLBD2",
+        "ST6GAL2",
+        "CFAP161",
+        "ABCC3",
+        "PRKCA",
+        "IGSF1",
+        "PNMA2",
+        "C3",
+        "CAMK2N1",
+        "WNT2B"
+      ]
+    },
+    "contrast_9ploss_vs_9pintact_mrtx1719": {
+      "jaccard": {
+        "j": 0.6356,
+        "same": 143,
+        "opp": 0,
+        "concordance": 1.0
+      },
+      "a_unique_up": [
+        "KTN1",
+        "MYH9",
+        "FTL",
+        "RPL36",
+        "RPL30",
+        "UQCRB",
+        "YWHAE",
+        "GPX4",
+        "EIF5A",
+        "YBX1",
+        "BTF3",
+        "RPL23A",
+        "HADHA",
+        "HNRNPDL",
+        "RPL3"
+      ],
+      "a_unique_dn": [
+        "CDC42BPB",
+        "RAB5A",
+        "SND1",
+        "PDXDC1",
+        "RGS17",
+        "ERN1",
+        "RAB3GAP2",
+        "KDELR2",
+        "NBEAL1",
+        "ZFHX3",
+        "UBE2H",
+        "TAPBP",
+        "APPBP2",
+        "P4HB",
+        "CREB3L2"
+      ],
+      "b_unique_up": [
+        "MT2A",
+        "MT-ATP6",
+        "CALM1",
+        "MT-ATP8",
+        "RPL24",
+        "PFN1",
+        "RPS21",
+        "RPS23",
+        "CRIP1",
+        "COX6B1",
+        "EIF1",
+        "MT-CYB",
+        "RPL13",
+        "AHCY",
+        "CAMLG"
+      ],
+      "b_unique_dn": [
+        "AKT3",
+        "FBXO34",
+        "NRCAM",
+        "DENND5A",
+        "TXNDC11",
+        "KCMF1",
+        "PDLIM5",
+        "WDR72",
+        "PNRC1",
+        "RHEB",
+        "DAP",
+        "CAPNS1",
+        "GBF1",
+        "PTGS2",
+        "ZNF33A"
+      ]
+    },
+    "contrast_8p8q_vs_tp53wt_sovilnesib": {
+      "jaccard": {
+        "j": 0.7523,
+        "same": 164,
+        "opp": 1,
+        "concordance": 0.9879
+      },
+      "a_unique_up": [
+        "CA8",
+        "EIF3A",
+        "RASSF3",
+        "HSPA8",
+        "MYL6",
+        "NEDD4",
+        "SOD1",
+        "RPS19",
+        "NRBP1",
+        "RPLP1",
+        "EIF4B",
+        "TRMT112",
+        "PSAP",
+        "GSTP1",
+        "CCT3"
+      ],
+      "a_unique_dn": [
+        "RIC8B",
+        "ADAM32",
+        "NFKBIZ",
+        "ARIH1",
+        "XG",
+        "YIPF5",
+        "DUSP16",
+        "FAM53C",
+        "C3ORF20",
+        "PCED1B",
+        "TRPV1"
+      ],
+      "b_unique_up": [
+        "GPI",
+        "RPS14",
+        "VIM",
+        "CIB1",
+        "PLEC",
+        "NME2",
+        "DDIT4",
+        "SMYD3",
+        "EEF1D",
+        "DCTN1",
+        "PDCD5",
+        "RPS16",
+        "RPL7A",
+        "RPS23",
+        "NDUFB9"
+      ],
+      "b_unique_dn": [
+        "SEC61A1",
+        "MT-ATP8",
+        "ZBED6",
+        "PRKCA",
+        "ATN1",
+        "IGSF1",
+        "GLIPR1",
+        "PLSCR1",
+        "USP53",
+        "STXBP5",
+        "RSPO3",
+        "GPR39",
+        "DAPK1"
+      ]
+    }
+  },
+  "m1_crispr_epistasis": {
+    "m1_kif18a_kd": {
+      "name": "KIF18A KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "VAMP2",
+        "TXNIP",
+        "HMOX1",
+        "BTG2",
+        "JCHAIN",
+        "KDM5B",
+        "CHD2",
+        "SP6",
+        "S100A13",
+        "SLC3A2",
+        "APOL4",
+        "BTG1"
+      ],
+      "top_dn_12": [
+        "NOLC1",
+        "DNAJC21",
+        "COA3",
+        "NT5DC2",
+        "SWI5",
+        "BAG2",
+        "ATP5MC1",
+        "PSMG1",
+        "ODC1",
+        "NCL",
+        "TOMM5",
+        "DCTPP1"
+      ],
+      "j_vs_gpx4": 0.0915,
+      "j_vs_myc": 0.106,
+      "j_vs_kif18a": 1.0,
+      "j_vs_prmt5": 0.1844
+    },
+    "m1_kifc1_kd": {
+      "name": "KIFC1 KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "CCNB1",
+        "GYPB",
+        "RAB33A",
+        "BTG1",
+        "TP53INP1",
+        "RHCE",
+        "TRAPPC6A",
+        "GTF2B",
+        "LGALS1",
+        "TUBA1A",
+        "MT-CYB",
+        "GSTA1"
+      ],
+      "top_dn_12": [
+        "TMX2",
+        "RRP1B",
+        "HSP90AA1",
+        "CD320",
+        "TOMM40",
+        "SSB",
+        "ODC1",
+        "HNRNPA2B1",
+        "CCT6A",
+        "HSPD1",
+        "STIP1",
+        "SRSF7"
+      ],
+      "j_vs_gpx4": 0.1208,
+      "j_vs_myc": 0.1517,
+      "j_vs_kif18a": 0.137,
+      "j_vs_prmt5": 0.1208
+    },
+    "m1_plk1_kd": {
+      "name": "PLK1 KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "MDK",
+        "BLVRB",
+        "GYPB",
+        "SLC25A37",
+        "SLC7A8",
+        "MT-CYB",
+        "CRYM",
+        "CPXM1",
+        "PRG2",
+        "APOC1",
+        "AQP3",
+        "TMEM54"
+      ],
+      "top_dn_12": [
+        "H1-5",
+        "TCP1",
+        "NCL",
+        "HSPA8",
+        "HNRNPA2B1",
+        "H1-4",
+        "EIF4A1",
+        "CCT5",
+        "SET",
+        "TOMM40",
+        "ENO1",
+        "PSMG1"
+      ],
+      "j_vs_gpx4": 0.1053,
+      "j_vs_myc": 0.1831,
+      "j_vs_kif18a": 0.0987,
+      "j_vs_prmt5": 0.1053
+    },
+    "m1_prmt5_kd": {
+      "name": "PRMT5 KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "SLC3A2",
+        "SH3BGRL3",
+        "TMEM158",
+        "SNRNP48",
+        "AREG",
+        "CLCA1",
+        "BTG2",
+        "CD69",
+        "LAPTM5",
+        "ATP6V0B",
+        "TMBIM6",
+        "CAP1"
+      ],
+      "top_dn_12": [
+        "H1-4",
+        "PSMG1",
+        "HSPE1",
+        "HSPD1",
+        "MGST1",
+        "CALR",
+        "GAL",
+        "NCL",
+        "PTMA",
+        "COCH",
+        "HEATR1",
+        "SRM"
+      ],
+      "j_vs_gpx4": 0.1126,
+      "j_vs_myc": 0.0633,
+      "j_vs_kif18a": 0.1844,
+      "j_vs_prmt5": 1.0
+    },
+    "m1_mat2a_kd": {
+      "name": "MAT2A KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "H2AC6",
+        "MDK",
+        "SLC3A2",
+        "GDF15",
+        "DDIT3",
+        "RAB32",
+        "IGFBP2",
+        "ZNF431",
+        "CD63",
+        "MAP1B",
+        "FAM89A",
+        "PRDX5"
+      ],
+      "top_dn_12": [
+        "H1-5",
+        "NOLC1",
+        "CDC45",
+        "H1-3",
+        "PAICS",
+        "TCP1",
+        "NR2F2",
+        "TOMM5",
+        "ENO1",
+        "MARCKSL1",
+        "TSR1",
+        "TOMM6"
+      ],
+      "j_vs_gpx4": 0.2969,
+      "j_vs_myc": 0.1067,
+      "j_vs_kif18a": 0.1074,
+      "j_vs_prmt5": 0.085
+    },
+    "m1_dual_mtap_prmt5_kd": {
+      "name": "MTAP + PRMT5 Dual KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "ANAPC16",
+        "PSMD4",
+        "PHF19",
+        "ZNHIT1",
+        "TRIM44",
+        "TMEM50A",
+        "RABIF",
+        "NPRL3",
+        "SNRPA1",
+        "SH3BGRL3",
+        "GYPE",
+        "MT-ATP6"
+      ],
+      "top_dn_12": [
+        "SLC25A19",
+        "NDUFA5",
+        "ZNRD2",
+        "RRM2",
+        "H1-5",
+        "NPM3",
+        "SRSF2",
+        "SACS",
+        "MCM4",
+        "GINS2",
+        "FTL",
+        "MCM6"
+      ],
+      "j_vs_gpx4": 0.1438,
+      "j_vs_myc": 0.0987,
+      "j_vs_kif18a": 0.0921,
+      "j_vs_prmt5": 0.1438
+    },
+    "m1_dual_tp53_kif18a_kd": {
+      "name": "TP53 + KIF18A Dual KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "GYPB",
+        "ZNF138",
+        "PDCD4",
+        "MDK",
+        "LIX1",
+        "ALOX12",
+        "SLC4A1",
+        "THRB",
+        "TENT5C",
+        "TMBIM1",
+        "MSRB2",
+        "TNRC6B"
+      ],
+      "top_dn_12": [
+        "PRDX3",
+        "RRP1B",
+        "ODC1",
+        "MAGOH",
+        "ENO1",
+        "CCDC85B",
+        "TOMM40",
+        "PTGES3",
+        "RPS26",
+        "NOLC1",
+        "RAN",
+        "NOP16"
+      ],
+      "j_vs_gpx4": 0.1507,
+      "j_vs_myc": 0.1429,
+      "j_vs_kif18a": 0.1438,
+      "j_vs_prmt5": 0.098
+    },
+    "m1_dual_tp53_kifc1_kd": {
+      "name": "TP53 + KIFC1 Dual KD",
+      "n_up": 96,
+      "n_dn": 96,
+      "top_up_12": [
+        "HBZ",
+        "BLVRB",
+        "SLC25A37",
+        "ALAS2",
+        "GYPB",
+        "CTSL",
+        "HEMGN",
+        "HBG2",
+        "HBG1",
+        "BTG1",
+        "CRYM",
+        "SLC7A8"
+      ],
+      "top_dn_12": [
+        "NOLC1",
+        "PPID",
+        "MEF2C",
+        "TEX30",
+        "CISD1",
+        "TOMM40",
+        "TIMM13",
+        "CELF2",
+        "TCP1",
+        "CCT5",
+        "SET",
+        "PPP1R14B"
+      ],
+      "j_vs_gpx4": 0.1174,
+      "j_vs_myc": 0.2212,
+      "j_vs_kif18a": 0.1134,
+      "j_vs_prmt5": 0.0781
+    },
+    "m1_dual_tp53_plk1_kd": {
+      "name": "TP53 + PLK1 Dual KD",
+      "n_up": 94,
+      "n_dn": 96,
+      "top_up_12": [
+        "GYPB",
+        "FAM83A",
+        "NENF",
+        "BLVRB",
+        "SLC25A37",
+        "HBZ",
+        "MDK",
+        "LGALS1",
+        "ALAS2",
+        "BTG1",
+        "CPXM1",
+        "SLC7A8"
+      ],
+      "top_dn_12": [
+        "H1-5",
+        "TRIAP1",
+        "TOMM40",
+        "B3GAT3",
+        "NOLC1",
+        "EIF3M",
+        "SET",
+        "CCT6A",
+        "HSP90AB1",
+        "NCL",
+        "SUPT16H",
+        "HSPD1"
+      ],
+      "j_vs_gpx4": 0.1138,
+      "j_vs_myc": 0.2018,
+      "j_vs_kif18a": 0.1053,
+      "j_vs_prmt5": 0.0873
+    },
+    "m1_dual_mtap_mat2a_kd": {
+      "name": "MTAP + MAT2A Dual KD",
+      "n_up": 96,
+      "n_dn": 96,
+      "top_up_12": [
+        "HSPA1A",
+        "FAM83A",
+        "MDK",
+        "FURIN",
+        "LGALS1",
+        "PDCD4",
+        "GDF15",
+        "BTG1",
+        "ALAS2",
+        "PRDX5",
+        "SMIM14",
+        "ZNF431"
+      ],
+      "top_dn_12": [
+        "PSMG1",
+        "TOMM40",
+        "NOLC1",
+        "MARCKSL1",
+        "TCP1",
+        "UQCRFS1",
+        "ODC1",
+        "C1QBP",
+        "CDC45",
+        "NCL",
+        "SET",
+        "HSPD1"
+      ],
+      "j_vs_gpx4": 0.1646,
+      "j_vs_myc": 0.1597,
+      "j_vs_kif18a": 0.1506,
+      "j_vs_prmt5": 0.1265
+    },
+    "m1_x_m2_dual_kif18a_gpx4_kd": {
+      "name": "KIF18A + GPX4 Dual KD",
+      "n_up": 109,
+      "n_dn": 82,
+      "top_up_12": [
+        "GZMB",
+        "CD84",
+        "MDK",
+        "BTG1",
+        "SMIM14",
+        "CPXM1",
+        "TMEM158",
+        "LGALS1",
+        "SH3BGRL3",
+        "CORO1A",
+        "BTG2",
+        "LYZ"
+      ],
+      "top_dn_12": [
+        "PSMG1",
+        "PHB1",
+        "NOLC1",
+        "HNRNPA2B1",
+        "HNRNPDL",
+        "HSPE1",
+        "ODC1",
+        "CYCS",
+        "MRPL12",
+        "NCL",
+        "FH",
+        "PTMA"
+      ],
+      "j_vs_gpx4": 0.1411,
+      "j_vs_myc": 0.1134,
+      "j_vs_kif18a": 0.161,
+      "j_vs_prmt5": 0.1179
+    },
+    "m1_dual_myc_wrn_8p8q_phenocopy": {
+      "name": "MYC + WRN Dual KD",
+      "n_up": 92,
+      "n_dn": 96,
+      "top_up_12": [
+        "BLVRB",
+        "BTG1",
+        "SLC25A37",
+        "NTS",
+        "HBZ",
+        "MYLIP",
+        "GYPB",
+        "ALAS2",
+        "PSAP",
+        "PPIC",
+        "HBA1",
+        "MDK"
+      ],
+      "top_dn_12": [
+        "CCT5",
+        "SSBP1",
+        "RSL1D1",
+        "HSPD1",
+        "GNL3",
+        "HSP90AB1",
+        "ENO1",
+        "CCT6A",
+        "PHB1",
+        "C1QBP",
+        "SET",
+        "HNRNPA2B1"
+      ],
+      "j_vs_gpx4": 0.1012,
+      "j_vs_myc": 0.1724,
+      "j_vs_kif18a": 0.0884,
+      "j_vs_prmt5": 0.0751
+    }
+  },
+  "m3_replicate_hits": {
+    "Ruxolitinib": {
+      "RICTOR": {
+        "up": 0,
+        "dn": 2
+      },
+      "MCL1": {
+        "up": 3,
+        "dn": 0
+      },
+      "FTH1": {
+        "up": 1,
+        "dn": 2
+      },
+      "FTL": {
+        "up": 0,
+        "dn": 3
+      },
+      "P4HB": {
+        "up": 0,
+        "dn": 2
+      },
+      "GAPDH": {
+        "up": 0,
+        "dn": 2
+      },
+      "PFKFB3": {
+        "up": 4,
+        "dn": 0
+      },
+      "GPI": {
+        "up": 4,
+        "dn": 0
+      },
+      "PPP1R15A": {
+        "up": 2,
+        "dn": 0
+      },
+      "LRP1": {
+        "up": 2,
+        "dn": 0
+      }
+    },
+    "Decitabine": {
+      "RICTOR": {
+        "up": 0,
+        "dn": 2
+      },
+      "MCL1": {
+        "up": 2,
+        "dn": 0
+      },
+      "BCL2L1": {
+        "up": 3,
+        "dn": 0
+      },
+      "FTH1": {
+        "up": 3,
+        "dn": 1
+      },
+      "FTL": {
+        "up": 0,
+        "dn": 3
+      },
+      "GAPDH": {
+        "up": 0,
+        "dn": 3
+      },
+      "PFKFB3": {
+        "up": 3,
+        "dn": 0
+      },
+      "GPI": {
+        "up": 4,
+        "dn": 0
+      },
+      "VIM": {
+        "up": 0,
+        "dn": 2
+      }
+    }
+  },
+  "m3_special_and_vct": {
+    "m3_class_baricitinib_cell0": {
+      "name": "Baricitinib",
+      "archetype": null,
+      "top_up_12": [
+        "HSP90AA1",
+        "AHNAK",
+        "CALM2",
+        "ASPH",
+        "CXCL5",
+        "HNRNPA2B1",
+        "ACTB",
+        "ROCK2",
+        "FAT1",
+        "SET",
+        "ALCAM",
+        "NCL"
+      ],
+      "top_dn_12": [
+        "NDRG1",
+        "MDM2",
+        "RAB1A",
+        "KCTD9",
+        "FBXL2",
+        "FA2H",
+        "WSB1",
+        "DNAJC25",
+        "SEC24A",
+        "HILPDA",
+        "OGA",
+        "SEC31A"
+      ],
+      "key_hits": {
+        "FTH1": {
+          "s1": -1,
+          "rank": -19,
+          "lfc": -0.1383,
+          "res_lfc": -0.1484
+        },
+        "SCD": {
+          "s1": -1,
+          "rank": -39,
+          "lfc": -0.1072,
+          "res_lfc": -0.054
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -17,
+          "lfc": -0.1855,
+          "res_lfc": -0.148
+        },
+        "MDM2": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2466,
+          "res_lfc": -0.2645
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 89,
+          "lfc": 0.1381,
+          "res_lfc": -0.0061
+        },
+        "LRP1": {
+          "s1": -1,
+          "rank": -20,
+          "lfc": -0.1351,
+          "res_lfc": -0.1281
+        },
+        "NDRG1": {
+          "s1": -1,
+          "rank": -1,
+          "lfc": -0.3052,
+          "res_lfc": -0.2766
+        }
+      }
+    },
+    "m3_class_adavosertib_wee1i_cell0": {
+      "name": "Adavosertib",
+      "archetype": null,
+      "top_up_12": [
+        "MT2A",
+        "AXL",
+        "VIM",
+        "HSP90AA1",
+        "RPS17",
+        "RPL7",
+        "MT-ND2",
+        "GAPDH",
+        "RPS27A",
+        "SET",
+        "RPL38",
+        "HSPD1"
+      ],
+      "top_dn_12": [
+        "LRP1",
+        "IGFBP3",
+        "MSI2",
+        "AKT3",
+        "NDRG1",
+        "NUP214",
+        "MACF1",
+        "STRN3",
+        "DENND4A",
+        "NDEL1",
+        "CLINT1",
+        "WDR72"
+      ],
+      "key_hits": {
+        "FTH1": {
+          "s1": -1,
+          "rank": -34,
+          "lfc": -0.0628,
+          "res_lfc": -0.0728
+        },
+        "FTL": {
+          "s1": 1,
+          "rank": 68,
+          "lfc": 0.0389,
+          "res_lfc": 0.0103
+        },
+        "GAPDH": {
+          "s1": 1,
+          "rank": 8,
+          "lfc": 0.0843,
+          "res_lfc": 0.1993
+        },
+        "AXL": {
+          "s1": 1,
+          "rank": 2,
+          "lfc": 0.1804,
+          "res_lfc": 0.1756
+        },
+        "VIM": {
+          "s1": 1,
+          "rank": 3,
+          "lfc": 0.187,
+          "res_lfc": 0.1985
+        },
+        "LRP1": {
+          "s1": -1,
+          "rank": -1,
+          "lfc": -0.2172,
+          "res_lfc": -0.2102
+        },
+        "NDRG1": {
+          "s1": -1,
+          "rank": -5,
+          "lfc": -0.279,
+          "res_lfc": -0.2503
+        },
+        "IGFBP3": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2808,
+          "res_lfc": -0.2076
+        }
+      }
+    },
+    "m3_class_ceralasertib_atri_cell0": {
+      "name": "Ceralasertib",
+      "archetype": null,
+      "top_up_12": [
+        "WDR43",
+        "RPL19",
+        "RPS17",
+        "RPL23",
+        "NPM1",
+        "RPS6",
+        "RPL7",
+        "RPS27A",
+        "RPL18",
+        "SET",
+        "RPL26",
+        "HSPD1"
+      ],
+      "top_dn_12": [
+        "ZBTB20",
+        "FTH1",
+        "PRKCA",
+        "VCL",
+        "P4HB",
+        "IGFBP3",
+        "SLCO1B3-SLCO1B7",
+        "MT-ND1",
+        "RGS17",
+        "MT-CO3",
+        "ZFP36L1",
+        "RCOR1"
+      ],
+      "key_hits": {
+        "PRKDC": {
+          "s1": 1,
+          "rank": 51,
+          "lfc": 0.033,
+          "res_lfc": 0.0235
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2134,
+          "res_lfc": -0.2234
+        },
+        "FTL": {
+          "s1": 1,
+          "rank": 68,
+          "lfc": 0.0389,
+          "res_lfc": 0.0103
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -5,
+          "lfc": -0.2373,
+          "res_lfc": -0.1997
+        },
+        "PFKFB3": {
+          "s1": 1,
+          "rank": 79,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 65,
+          "lfc": 0.1519,
+          "res_lfc": 0.0076
+        },
+        "IGFBP3": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.2633,
+          "res_lfc": -0.19
+        }
+      }
+    },
+    "m3_cytokine_ifnb1_tahoe": {
+      "name": "IFNB1",
+      "archetype": null,
+      "top_up_12": [
+        "HSP90AA1",
+        "HSPA8",
+        "HNRNPA2B1",
+        "DNAJA1",
+        "CALM2",
+        "HSPH1",
+        "HSPD1",
+        "FTL",
+        "ARL6IP1",
+        "SET",
+        "KRT18",
+        "PTMA"
+      ],
+      "top_dn_12": [
+        "SERPINE1",
+        "NDRG1",
+        "CA12",
+        "SEC31A",
+        "FMNL2",
+        "LRP1",
+        "ITGB1",
+        "HELZ",
+        "NBAS",
+        "GRB10",
+        "NAV2",
+        "KCTD9"
+      ],
+      "key_hits": {
+        "FTL": {
+          "s1": 1,
+          "rank": 8,
+          "lfc": 0.2218,
+          "res_lfc": 0.1932
+        },
+        "SCD": {
+          "s1": -1,
+          "rank": -72,
+          "lfc": -0.0623,
+          "res_lfc": -0.0091
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -16,
+          "lfc": -0.1911,
+          "res_lfc": -0.1536
+        },
+        "CBLB": {
+          "s1": -1,
+          "rank": -19,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 54,
+          "lfc": 0.1647,
+          "res_lfc": 0.0205
+        },
+        "LRP1": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.1976,
+          "res_lfc": -0.1906
+        },
+        "LOXL2": {
+          "s1": -1,
+          "rank": -71,
+          "lfc": -0.0224,
+          "res_lfc": -0.0104
+        },
+        "NDRG1": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2996,
+          "res_lfc": -0.271
+        }
+      }
+    },
+    "m3_cytokine_ifng_tahoe": {
+      "name": "IFNG",
+      "archetype": null,
+      "top_up_12": [
+        "PPP1R15A",
+        "JUN",
+        "ZFP36",
+        "FAT1",
+        "KLF10",
+        "QKI",
+        "CAVIN1",
+        "KDM6B",
+        "CAMTA1",
+        "REL",
+        "NEDD4L",
+        "HNRNPH3"
+      ],
+      "top_dn_12": [
+        "CBLB",
+        "PIK3C2A",
+        "LRP1",
+        "MYO1E",
+        "P4HB",
+        "FTH1",
+        "ZCCHC7",
+        "CA12",
+        "GAPDH",
+        "SPTBN1",
+        "RARS1",
+        "KCTD9"
+      ],
+      "key_hits": {
+        "FTH1": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.197,
+          "res_lfc": -0.207
+        },
+        "SCD": {
+          "s1": -1,
+          "rank": -80,
+          "lfc": -0.057,
+          "res_lfc": -0.0038
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -5,
+          "lfc": -0.2382,
+          "res_lfc": -0.2007
+        },
+        "GAPDH": {
+          "s1": -1,
+          "rank": -9,
+          "lfc": -0.3374,
+          "res_lfc": -0.2224
+        },
+        "CBLB": {
+          "s1": -1,
+          "rank": -1,
+          "lfc": -0.2303,
+          "res_lfc": -0.2183
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 1,
+          "lfc": 0.3305,
+          "res_lfc": 0.1863
+        },
+        "LRP1": {
+          "s1": -1,
+          "rank": -3,
+          "lfc": -0.2091,
+          "res_lfc": -0.2021
+        },
+        "NDRG1": {
+          "s1": -1,
+          "rank": -25,
+          "lfc": -0.1828,
+          "res_lfc": -0.1542
+        }
+      }
+    },
+    "m3_vct_irdshigh_stinglow_ruxolitinib": {
+      "name": "Ruxolitinib",
+      "archetype": "TCGA_IRDSHigh_STING1Low",
+      "top_up_12": [
+        "AHNAK",
+        "SET",
+        "RPS27A",
+        "AHNAK2",
+        "MSN",
+        "FLNB",
+        "PLEC",
+        "GPI",
+        "PFKFB3",
+        "MYH9",
+        "SAMD4A",
+        "ANXA2"
+      ],
+      "top_dn_12": [
+        "IGFBP4",
+        "MT-CO3",
+        "MT-ND1",
+        "PNRC1",
+        "WSB1",
+        "ARL5B",
+        "BTG1",
+        "MT-CO1",
+        "PTBP3",
+        "FTH1",
+        "RICTOR",
+        "SLC25A37"
+      ],
+      "key_hits": {
+        "B2M": {
+          "s1": -1,
+          "rank": -56,
+          "lfc": 0.0346,
+          "res_lfc": -0.0231
+        },
+        "HLA-B": {
+          "s1": -1,
+          "rank": -24,
+          "lfc": -0.1078,
+          "res_lfc": -0.0918
+        },
+        "TAPBP": {
+          "s1": -1,
+          "rank": -53,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "RICTOR": {
+          "s1": -1,
+          "rank": -11,
+          "lfc": -0.1935,
+          "res_lfc": -0.1772
+        },
+        "MCL1": {
+          "s1": 1,
+          "rank": 14,
+          "lfc": 0.1499,
+          "res_lfc": 0.1231
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -10,
+          "lfc": -0.1846,
+          "res_lfc": -0.1947
+        },
+        "SCD": {
+          "s1": -1,
+          "rank": -41,
+          "lfc": -0.1022,
+          "res_lfc": -0.049
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -25,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "GAPDH": {
+          "s1": -1,
+          "rank": -59,
+          "lfc": -0.1363,
+          "res_lfc": -0.0212
+        },
+        "PFKFB3": {
+          "s1": 1,
+          "rank": 9,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "GPI": {
+          "s1": 1,
+          "rank": 8,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "PTGS2": {
+          "s1": -1,
+          "rank": -43,
+          "lfc": 0.0,
+          "res_lfc": 0.0
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 25,
+          "lfc": 0.231,
+          "res_lfc": 0.0868
+        }
+      }
+    },
+    "m3_vct_irdslow_stinghigh_ruxolitinib": {
+      "name": "Ruxolitinib",
+      "archetype": "TCGA_IRDSLow_STING1High",
+      "top_up_12": [
+        "AHNAK",
+        "SET",
+        "RPS27A",
+        "GPI",
+        "MSN",
+        "NPM1",
+        "PLEC",
+        "AHNAK2",
+        "PFKFB3",
+        "MYH9",
+        "HSPD1",
+        "ANXA2"
+      ],
+      "top_dn_12": [
+        "IGFBP4",
+        "MT-CO3",
+        "MT-ND1",
+        "PNRC1",
+        "WSB1",
+        "MT-CO1",
+        "BTG1",
+        "LUC7L",
+        "MORF4L2",
+        "ARL5B",
+        "RICTOR",
+        "SLC25A37"
+      ],
+      "key_hits": {
+        "B2M": {
+          "s1": -1,
+          "rank": -68,
+          "lfc": 0.0443,
+          "res_lfc": -0.0134
+        },
+        "HLA-B": {
+          "s1": -1,
+          "rank": -54,
+          "lfc": -0.0403,
+          "res_lfc": -0.0242
+        },
+        "TAPBP": {
+          "s1": -1,
+          "rank": -59,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "RICTOR": {
+          "s1": -1,
+          "rank": -11,
+          "lfc": -0.2019,
+          "res_lfc": -0.1856
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -20,
+          "lfc": -0.1318,
+          "res_lfc": -0.1418
+        },
+        "SCD": {
+          "s1": -1,
+          "rank": -39,
+          "lfc": -0.1075,
+          "res_lfc": -0.0543
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -16,
+          "lfc": -0.191,
+          "res_lfc": -0.1534
+        },
+        "GAPDH": {
+          "s1": -1,
+          "rank": -52,
+          "lfc": -0.1406,
+          "res_lfc": -0.0255
+        },
+        "PFKFB3": {
+          "s1": 1,
+          "rank": 9,
+          "lfc": 0.1657,
+          "res_lfc": 0.1428
+        },
+        "GPI": {
+          "s1": 1,
+          "rank": 4,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "PTGS2": {
+          "s1": -1,
+          "rank": -33,
+          "lfc": -0.0905,
+          "res_lfc": -0.0664
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 36,
+          "lfc": 0.1999,
+          "res_lfc": 0.0557
+        },
+        "VIM": {
+          "s1": -1,
+          "rank": -48,
+          "lfc": null,
+          "res_lfc": null
+        }
+      }
+    },
+    "m3_vct_irdshigh_stinglow_baricitinib": {
+      "name": "Baricitinib",
+      "archetype": "TCGA_IRDSHigh_STING1Low",
+      "top_up_12": [
+        "HSP90AA1",
+        "SET",
+        "PTMA",
+        "RPS27A",
+        "NCL",
+        "CALM2",
+        "HNRNPA2B1",
+        "RPL26",
+        "NPM1",
+        "RPL19",
+        "RPS6",
+        "HSPD1"
+      ],
+      "top_dn_12": [
+        "MDM2",
+        "NDRG1",
+        "CBLB",
+        "KCTD9",
+        "FBXL2",
+        "RAB1A",
+        "WSB1",
+        "FA2H",
+        "SEC24A",
+        "PIK3C2A",
+        "OGA",
+        "SEC31A"
+      ],
+      "key_hits": {
+        "PRKDC": {
+          "s1": 1,
+          "rank": 37,
+          "lfc": 0.0605,
+          "res_lfc": 0.0511
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -86,
+          "lfc": 0.0131,
+          "res_lfc": 0.0031
+        },
+        "SCD": {
+          "s1": -1,
+          "rank": -15,
+          "lfc": -0.2012,
+          "res_lfc": -0.1481
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -39,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "MDM2": {
+          "s1": -1,
+          "rank": -1,
+          "lfc": -0.2413,
+          "res_lfc": -0.2592
+        },
+        "CBLB": {
+          "s1": -1,
+          "rank": -3,
+          "lfc": -0.2219,
+          "res_lfc": -0.2099
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 66,
+          "lfc": 0.1501,
+          "res_lfc": 0.0059
+        },
+        "LRP1": {
+          "s1": -1,
+          "rank": -13,
+          "lfc": -0.1666,
+          "res_lfc": -0.1596
+        },
+        "NDRG1": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2983,
+          "res_lfc": -0.2696
+        }
+      }
+    },
+    "m3_x_m2_vct_irdshigh_stinglow_exatecan": {
+      "name": "Exatecan",
+      "archetype": "TCGA_IRDSHigh_STING1Low",
+      "top_up_12": [
+        "USP3",
+        "PGK1",
+        "NUP58",
+        "WAC",
+        "UPP1",
+        "KTN1",
+        "OLA1",
+        "NAP1L1",
+        "QKI",
+        "SET",
+        "HSPA9",
+        "RPS17"
+      ],
+      "top_dn_12": [
+        "ZBTB20",
+        "LRP1",
+        "LOXL2",
+        "CA12",
+        "IGFBP3",
+        "RNF213",
+        "NDRG1",
+        "SP100",
+        "OAS3",
+        "PLSCR1",
+        "C3",
+        "RIGI"
+      ],
+      "key_hits": {
+        "TAP1": {
+          "s1": -1,
+          "rank": -94,
+          "lfc": -0.0002,
+          "res_lfc": 0.0023
+        },
+        "STAT1": {
+          "s1": -1,
+          "rank": -17,
+          "lfc": -0.1346,
+          "res_lfc": -0.1244
+        },
+        "IFI6": {
+          "s1": -1,
+          "rank": -52,
+          "lfc": -0.029,
+          "res_lfc": -0.0157
+        },
+        "MX1": {
+          "s1": -1,
+          "rank": -16,
+          "lfc": -0.1185,
+          "res_lfc": -0.1072
+        },
+        "RNF213": {
+          "s1": -1,
+          "rank": -6,
+          "lfc": -0.1854,
+          "res_lfc": -0.159
+        },
+        "FTH1": {
+          "s1": -1,
+          "rank": -26,
+          "lfc": -0.1074,
+          "res_lfc": -0.1175
+        },
+        "P4HB": {
+          "s1": -1,
+          "rank": -35,
+          "lfc": null,
+          "res_lfc": null
+        },
+        "PPP1R15A": {
+          "s1": 1,
+          "rank": 24,
+          "lfc": 0.2352,
+          "res_lfc": 0.091
+        },
+        "LRP1": {
+          "s1": -1,
+          "rank": -2,
+          "lfc": -0.2122,
+          "res_lfc": -0.2052
+        },
+        "LOXL2": {
+          "s1": -1,
+          "rank": -3,
+          "lfc": -0.1952,
+          "res_lfc": -0.1832
+        },
+        "NDRG1": {
+          "s1": -1,
+          "rank": -7,
+          "lfc": -0.2677,
+          "res_lfc": -0.2391
+        },
+        "IGFBP3": {
+          "s1": -1,
+          "rank": -5,
+          "lfc": -0.2674,
+          "res_lfc": -0.1942
+        }
+      }
+    }
+  },
+  "m3_vct_contrasts": {
+    "rux_irdshigh_vs_irdslow": {
+      "jaccard": {
+        "j": 0.5179,
+        "same": 130,
+        "opp": 2,
+        "concordance": 0.9697
+      },
+      "a_unique_up": [
+        "FLNB",
+        "SAMD4A",
+        "MCL1",
+        "TMSB10",
+        "SNRNP70",
+        "EIF4G1",
+        "CLNS1A",
+        "PTTG1IP",
+        "FKBP8",
+        "BAP1",
+        "DDX23",
+        "EIF4B",
+        "DHX38",
+        "RPS15A",
+        "NFE2L1"
+      ],
+      "a_unique_dn": [
+        "DGKD",
+        "FAM107B",
+        "SSH1",
+        "NCOA7",
+        "USP34",
+        "ECD",
+        "IFNAR1",
+        "ZBED6",
+        "STRN3",
+        "TWSG1",
+        "DTX2",
+        "TRIM5",
+        "ATF3",
+        "ZNF518A",
+        "LGALS3BP"
+      ],
+      "b_unique_up": [
+        "ANP32B",
+        "UACA",
+        "SHB",
+        "CALU",
+        "ACTG1",
+        "RPS6",
+        "DENR",
+        "RPL26",
+        "KHNYN",
+        "HNRNPA2B1",
+        "YWHAE",
+        "PCBP2",
+        "TNIP1",
+        "CTTN",
+        "DHX34"
+      ],
+      "b_unique_dn": [
+        "RPL36A",
+        "TMSB10",
+        "TPT1",
+        "RPS24",
+        "VIM",
+        "SLC2A3",
+        "S100A6",
+        "RPL35A",
+        "RPS23",
+        "S100A10",
+        "RPL32",
+        "MT-ND2",
+        "IBTK",
+        "CCNI",
+        "VDAC1"
+      ]
+    },
+    "exatecan_vs_rux_in_irdshigh": {
+      "jaccard": {
+        "j": 0.1079,
+        "same": 37,
+        "opp": 1,
+        "concordance": 0.9474
+      },
+      "a_unique_up": [
+        "USP3",
+        "PGK1",
+        "NUP58",
+        "WAC",
+        "UPP1",
+        "KTN1",
+        "OLA1",
+        "NAP1L1",
+        "QKI",
+        "HSPA9",
+        "RPS17",
+        "SUZ12",
+        "RTN4",
+        "DDX21",
+        "IPO7"
+      ],
+      "a_unique_dn": [
+        "ZBTB20",
+        "LRP1",
+        "LOXL2",
+        "CA12",
+        "IGFBP3",
+        "RNF213",
+        "NDRG1",
+        "SP100",
+        "OAS3",
+        "PLSCR1",
+        "C3",
+        "RIGI",
+        "OSMR",
+        "DHRSX",
+        "ANXA4"
+      ],
+      "b_unique_up": [
+        "AHNAK",
+        "AHNAK2",
+        "MSN",
+        "FLNB",
+        "PLEC",
+        "GPI",
+        "PFKFB3",
+        "SAMD4A",
+        "ANXA2",
+        "RALB",
+        "MCL1",
+        "EEF2",
+        "TMSB10",
+        "DYNC1H1",
+        "HNRNPA3"
+      ],
+      "b_unique_dn": [
+        "PNRC1",
+        "WSB1",
+        "ARL5B",
+        "BTG1",
+        "PTBP3",
+        "RICTOR",
+        "SLC25A37",
+        "LUC7L",
+        "MT-ND5",
+        "PLEKHB2",
+        "MT-ATP6",
+        "MORF4L2",
+        "PTP4A2",
+        "HILPDA",
+        "DGKD"
+      ]
+    },
+    "baricitinib_vs_rux_in_irdshigh": {
+      "jaccard": {
+        "j": 0.1515,
+        "same": 50,
+        "opp": 0,
+        "concordance": 1.0
+      },
+      "a_unique_up": [
+        "HSP90AA1",
+        "PTMA",
+        "CALM2",
+        "HNRNPA2B1",
+        "RPL26",
+        "RPL19",
+        "RPS6",
+        "CFL1",
+        "ASPH",
+        "FAT1",
+        "EIF5A",
+        "RPS17",
+        "RPL7",
+        "PRDX1",
+        "SNRPB"
+      ],
+      "a_unique_dn": [
+        "MDM2",
+        "NDRG1",
+        "CBLB",
+        "RAB1A",
+        "FA2H",
+        "SEC24A",
+        "PIK3C2A",
+        "OGA",
+        "SEC31A",
+        "LRP1",
+        "GBF1",
+        "MINDY2",
+        "MON2",
+        "ACBD3",
+        "HM13"
+      ],
+      "b_unique_up": [
+        "AHNAK",
+        "AHNAK2",
+        "FLNB",
+        "PLEC",
+        "GPI",
+        "PFKFB3",
+        "MYH9",
+        "SAMD4A",
+        "ANXA2",
+        "RALB",
+        "MCL1",
+        "EEF2",
+        "TMSB10",
+        "DYNC1H1",
+        "EIF4A2"
+      ],
+      "b_unique_dn": [
+        "MT-ND1",
+        "PNRC1",
+        "ARL5B",
+        "RICTOR",
+        "MT-ND4",
+        "MT-ND5",
+        "PLEKHB2",
+        "MT-ATP6",
+        "PTP4A2",
+        "DGKD",
+        "JUNB",
+        "ZFP36",
+        "HLA-B",
+        "ATG7",
+        "DUSP1"
+      ]
+    }
+  },
+  "m3_crispr_epistasis": {
+    "m3_sting1_kd": {
+      "name": "STING1 KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "SLC3A2",
+        "SPCS2",
+        "ATP6V0C",
+        "PDRG1",
+        "CKS2",
+        "WDR83OS",
+        "BTG1",
+        "RNPS1",
+        "CCDC12",
+        "SAP18",
+        "MKRN1",
+        "BUD31"
+      ],
+      "top_dn_12": [
+        "RRM2",
+        "MARCKSL1",
+        "CDC45",
+        "MDN1",
+        "TTC3",
+        "H1-5",
+        "EEF2",
+        "EXOSC8",
+        "SKP2",
+        "BAG2",
+        "PRKDC",
+        "METTL21A"
+      ]
+    },
+    "m3_jak1_kd": {
+      "name": "JAK1 KD",
+      "n_up": 40,
+      "n_dn": 40,
+      "top_up_12": [
+        "HBZ",
+        "BLVRB",
+        "GYPB",
+        "ALAS2",
+        "CRYM",
+        "TESC",
+        "SLC25A37",
+        "BTG1",
+        "HBG2",
+        "GSTP1",
+        "TXNIP",
+        "TSC22D1"
+      ],
+      "top_dn_12": [
+        "H1-2",
+        "H1-4",
+        "NOLC1",
+        "MT-ND4L",
+        "NCL",
+        "CCT6A",
+        "HSPD1",
+        "MARCKSL1",
+        "HSP90AA1",
+        "NPM1",
+        "ENO1",
+        "PRDX1"
+      ]
+    },
+    "m3_crispr_stat1_kd": {
+      "name": "STAT1 KD",
+      "n_up": 96,
+      "n_dn": 96,
+      "top_up_12": [
+        "SLC3A2",
+        "ZFAND2A",
+        "TXNIP",
+        "SOCS2",
+        "CHD2",
+        "RSRC2",
+        "RLF",
+        "IER2",
+        "BCLAF1",
+        "SON",
+        "BUD31",
+        "DDIT3"
+      ],
+      "top_dn_12": [
+        "HBZ",
+        "MARCKSL1",
+        "CALR",
+        "CKB",
+        "NAP1L1",
+        "GP1BB",
+        "COCH",
+        "MGST1",
+        "SRM",
+        "PRKDC",
+        "LMO2",
+        "ATP5F1D"
+      ]
+    },
+    "m3_crispr_xrcc5_ku80_kd": {
+      "name": "XRCC5 KD",
+      "n_up": 95,
+      "n_dn": 96,
+      "top_up_12": [
+        "SH3BGRL3",
+        "BTG1",
+        "MDK",
+        "LGALS1",
+        "HMGCL",
+        "CD63",
+        "S100A13",
+        "POLD4",
+        "S100A11",
+        "PRDX5",
+        "DDIT3",
+        "RABAC1"
+      ],
+      "top_dn_12": [
+        "XRCC5",
+        "ABCE1",
+        "NCL",
+        "HSPD1",
+        "TUBA1B",
+        "NOLC1",
+        "ODC1",
+        "PTMA",
+        "HSPA4",
+        "HSP90AA1",
+        "RAN",
+        "HNRNPA2B1"
+      ]
+    },
+    "m3_dual_sting1_jak1_kd": {
+      "name": "STING1 + JAK1 Dual KD",
+      "n_up": 96,
+      "n_dn": 96,
+      "top_up_12": [
+        "MKLN1",
+        "COPZ1",
+        "EIF1B",
+        "SLC3A2",
+        "ATP6V0C",
+        "MRPL40",
+        "SCNM1",
+        "ATP6V0B",
+        "RNF220",
+        "ATIC",
+        "IGBP1",
+        "CFAP20"
+      ],
+      "top_dn_12": [
+        "HBZ",
+        "HBG2",
+        "APOE",
+        "MYL4",
+        "VARS1",
+        "MT-ND4L",
+        "CIB1",
+        "MGST1",
+        "COCH",
+        "HK1",
+        "RANGAP1",
+        "SMAGP"
+      ]
+    },
+    "m3_dual_msh2_wee1_kd": {
+      "name": "MSH2 + WEE1 Dual KD",
+      "n_up": 94,
+      "n_dn": 95,
+      "top_up_12": [
+        "UROD",
+        "PHGDH",
+        "MDK",
+        "PRG2",
+        "DDIT4",
+        "CALCOCO2",
+        "TXNIP",
+        "POLD4",
+        "FXYD5",
+        "ANXA1",
+        "TUBB2B",
+        "SLC7A8"
+      ],
+      "top_dn_12": [
+        "MSH2",
+        "PPAN",
+        "PSMG1",
+        "UBE2M",
+        "MDN1",
+        "SRSF7",
+        "ODC1",
+        "NCL",
+        "PAICS",
+        "HSPA9",
+        "SET",
+        "HSPD1"
+      ]
+    }
+  }
+}

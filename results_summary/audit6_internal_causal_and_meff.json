@@ -1,0 +1,207 @@
+{
+  "multiple_testing_audit": {
+    "nominal_features": 1452,
+    "nonconstant_features": 1452,
+    "meff_features_nyholt": 1438.9,
+    "meff_features_liji": 829.0,
+    "meff_features_galwey": 860.9,
+    "top10_eigenvalues": [
+      77.85,
+      68.95,
+      57.62,
+      30.91,
+      27.89,
+      23.6,
+      20.85,
+      17.73,
+      16.31,
+      14.01
+    ],
+    "pct_variance_top100_pcs": 52.09,
+    "effective_2way_hypotheses_liji": 6177708,
+    "effective_3pole_hypotheses_liji": 1702988172,
+    "fwer_005_2way_threshold_p": 8.09361659696444e-09,
+    "fwer_005_3pole_spectral_p": 2.9360156941829896e-11,
+    "fwer_005_naive_355B_bonferroni_p": 1.4054584270791082e-13
+  },
+  "discovery1_centromeric_polarity": {
+    "n_arm_profiled": 10440,
+    "chr5_5pGain_5qLoss": 851,
+    "chr5_5pLoss_5qGain": 1,
+    "chr5_ratio": 851.0,
+    "chr5_binomial_p": 5.680972946522248e-254,
+    "chr5_lineages_consistent": "17/17",
+    "chr8_8pLoss_8qGain": 1403,
+    "chr8_8pGain_8qLoss": 6,
+    "chr8_ratio": 233.83,
+    "chr8_binomial_p": 0.0,
+    "chr8_lineages_consistent": "20/20"
+  },
+  "discovery2_aneuploid_immune_erasure_tcga": {
+    "n_high_tmb_ge10": 1280,
+    "cyt_z_low_fga": 0.5503,
+    "cyt_z_high_fga": 0.0105,
+    "cyt_welch_t": -11.166,
+    "cyt_welch_p": 1.131867290779581e-27,
+    "chr9p_copy_vs_cyt_r_in_hiTMB": 0.23,
+    "chr9p_copy_vs_cyt_p_in_hiTMB": 9.897600257165882e-15,
+    "tcga_pre_ici_os_unstratified_hr": 1.5479,
+    "tcga_pre_ici_os_unstratified_p": 3.82750722029365e-05,
+    "tcga_pre_ici_os_cancer_stratified_hr": 1.1771,
+    "tcga_pre_ici_os_cancer_stratified_p": 0.18599821107614023
+  },
+  "discovery3_non_cns_neural_mimicry": {
+    "excluded_lineages": [
+      "GBM",
+      "LGG",
+      "PCPG",
+      "SKCM",
+      "UVM"
+    ],
+    "l1cam_non_cns_dss": {
+      "n": 8101,
+      "events": 1506,
+      "hr": 1.2161,
+      "ci95": [
+        1.1577,
+        1.2775
+      ],
+      "z": 7.785,
+      "p": 6.993280113953768e-15
+    },
+    "composite_L1CAM_SRRM4_minus_REST_non_cns_dss": {
+      "n": 8101,
+      "events": 1506,
+      "hr": 1.1675,
+      "ci95": [
+        1.1121,
+        1.2256
+      ],
+      "z": 6.247,
+      "p": 4.196842631395363e-10
+    }
+  },
+  "discovery4_tubulin_and_motors_tcga": {
+    "tubulin_triad_TUBA1C_TUBB6_TUBB3_dss": {
+      "n": 9427,
+      "events": 1942,
+      "hr": 1.1999,
+      "ci95": [
+        1.1575,
+        1.2439
+      ],
+      "z": 9.924,
+      "p": 3.2699633274086075e-23
+    },
+    "kif18a_wc_z_by_tp53_allele": {
+      "wt_mean": -0.1084,
+      "missense_mean": 0.1966,
+      "truncating_mean": 0.2645,
+      "p_trunc_vs_wt": 1.1527611829697253e-35,
+      "p_trunc_vs_missense": 0.037166333721216055
+    }
+  },
+  "discovery5_rt_causal_bias_audit": {
+    "baseline_cd274_meth_x_rt_dss": {
+      "n": 8211,
+      "events": 1623,
+      "hr_int": 0.7121,
+      "ci95": [
+        0.6224,
+        0.8146
+      ],
+      "p_int": 7.486385805579068e-07
+    },
+    "cimp_and_idh1_adjusted_dss": {
+      "n": 8211,
+      "hr_int": 0.744,
+      "ci95": [
+        0.6518,
+        0.8492
+      ],
+      "p_int": 1.170787157729531e-05
+    },
+    "non_glioma_no_LGG_no_GBM_cimp_adjusted": {
+      "n": 7647,
+      "events": 1450,
+      "hr_int": 0.8692,
+      "ci95": [
+        0.7524,
+        1.0043
+      ],
+      "p_int": 0.05719553966670238,
+      "rt1_subgroup_hr": 0.9219,
+      "rt1_subgroup_p": 0.22915773547867857
+    },
+    "landmark_3month_cimp_adjusted": {
+      "n": 7877,
+      "events": 1551,
+      "hr_int": 0.7398,
+      "p_int": 1.0388691704873629e-05
+    },
+    "landmark_6month_cimp_adjusted": {
+      "n": 7561,
+      "events": 1436,
+      "hr_int": 0.6942,
+      "p_int": 3.18709002675007e-07
+    },
+    "iptw_stratum_stabilized_plus_3m_landmark": {
+      "n": 7877,
+      "events": 1551,
+      "hr_int": 0.7377,
+      "ci95": [
+        0.6371,
+        0.8542
+      ],
+      "p_int": 4.768916637608254e-05
+    },
+    "within_LGG_IDH1_1p19q_subtype_deconfounded": {
+      "n": 470,
+      "events": 111,
+      "hr_int": 1.1733,
+      "p_int": 0.4360242041680904
+    },
+    "lolo_jackknife_worst_dropped_lineage": {
+      "dropped_cancer": "LGG",
+      "hr_int": 0.8294,
+      "p_int": 0.006626435473995279
+    },
+    "lolo_jackknife_strongest_dropped_lineage": {
+      "dropped_cancer": "MESO",
+      "hr_int": 0.6914,
+      "p_int": 1.5528597617018768e-07
+    },
+    "chronic_irds_minus_sting1_x_rt": {
+      "landmark_3m_hr_int": 1.2458,
+      "landmark_3m_p_int": 1.527169053554435e-06,
+      "non_glioma_hr_int": 1.2084,
+      "non_glioma_p_int": 0.00025965892188045344
+    }
+  },
+  "discovery6_bak1_tp53_audit": {
+    "bak1_mrna_multivar_os": {
+      "hr": 1.1025,
+      "p": 1.9990026768414496e-07
+    },
+    "bak1_rppa_multivar_os": {
+      "hr": 0.9489,
+      "p": 0.026374754009130714
+    },
+    "bak1_dptm_multivar_os": {
+      "n": 9890,
+      "events": 2929,
+      "hr": 0.9002,
+      "ci95": [
+        0.8606,
+        0.9417
+      ],
+      "p": 4.743014953625813e-06
+    },
+    "bak1_dptm_lolo_worst_drop": {
+      "dropped": "LGG",
+      "hr": 0.9225,
+      "p": 0.00059194732854238
+    }
+  },
+  "elapsed_sec": 2.07
+}
